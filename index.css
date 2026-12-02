@@ -1,0 +1,46 @@
+body{
+    background-color: #14213d;
+    text-align: center;
+    margin: 10px;
+    color: aliceblue;
+
+}
+#count-el{
+    font-size: 100px;
+    margin: 0;
+    margin-bottom: 20px;
+}
+
+#increment-btn{
+    background-color: #677b79;
+    color: #000000;
+     border: 1px solid #a7a690 ;
+}
+#increment-btn:hover{
+    background-color: #a7a690;
+}
+
+#save{
+    background-color: #283618;
+    color: white;
+    border: 1px solid #606c38 ;
+}
+#save:hover{
+    background-color: #606c38;
+    color: white;
+}
+
+.btn-reset{
+    background-color: #bc6c25;
+    color: black;
+    border: 1px solid #dda15e;
+}
+.btn-reset:hover{
+    background-color: #dda15e;
+
+}
+.btn{
+    padding: 10px 16px;
+    width: 150px;
+    border-radius: 20px;
+}
